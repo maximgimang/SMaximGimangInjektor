@@ -1,6 +1,6 @@
 {
-  "app_version_code": 395,
-  "app_version_name": "1.0.395",
+  "app_version_code": 396,
+  "app_version_name": "1.0.396",
   "app_update_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/app-latest/MaximGimang-Injektor-latest.apk",
   "app_changelog": "OTA Mod Downloader: download & update file .so langsung dari cache MaximGimang tanpa update APK.",
   "root_games": [
@@ -29,7 +29,7 @@
       "mod_file": "libmod_lordsmobile_inj.so",
       "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_lordsmobile_inj.so",
       "badge": "ROOT INJECT",
-      "mod_version": "Mod v2.214.1",
+      "mod_version": "Mod v2.214.2",
       "supported_version": "2.214",
       "supported_code": 720,
       "publisher": "Maxim Mods",
@@ -225,7 +225,7 @@
       "mod_file": "libmod_lordsmobile_inj.so",
       "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_lordsmobile_inj.so",
       "badge": "NON-ROOT INJECT",
-      "mod_version": "Mod v2.214.1",
+      "mod_version": "Mod v2.214.2",
       "supported_version": "2.214",
       "supported_code": 720,
       "publisher": "Maxim Mods",
