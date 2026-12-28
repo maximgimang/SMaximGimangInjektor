@@ -63,6 +63,24 @@
       ]
     },
     {
+      "title": "Mobile Legends: Bang Bang [INT]",
+      "pkg": "com.mobile.legends",
+      "script": "remote://libmod_mlbb_inj.so",
+      "mod_file": "libmod_mlbb_inj.so",
+      "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_mlbb_inj.so",
+      "badge": "ROOT • INT",
+      "mod_version": "Mod v2.2.38",
+      "supported_version": "2.2.38",
+      "supported_code": 211812583,
+      "publisher": "Maxim Mods",
+      "description": "INT (Internal / Dobby Hook): hook BattleManager.Update + Camera.WorldToScreenPoint langsung di main thread Unity.",
+      "features": [
+        "ESP Read-Only (Box, Nama, HP, Jarak, Monster, Alert)",
+        "Room Info HUD (FPS, Musuh, HP%)",
+        "Maphack, No Fog & Zoom View (Default OFF)"
+      ]
+    },
+    {
       "title": "Survival RPG: Island Escape [EXT]",
       "pkg": "com.action.survival.craft.rpg",
       "script": "remote://libmod_survivalrpg_ext.so",
