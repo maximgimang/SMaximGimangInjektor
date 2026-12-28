@@ -183,6 +183,26 @@
       ]
     },
     {
+      "title": "The Guardian (Valofe) [EXT]",
+      "pkg": "com.valofe.guardians",
+      "script": "remote://libmod_guardians_ext.so",
+      "mod_file": "libmod_guardians_ext.so",
+      "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_guardians_ext.so",
+      "badge": "ROOT • EXT",
+      "mod_version": "Mod v1.0.20",
+      "supported_version": "1.0.20",
+      "supported_code": 0,
+      "publisher": "Maxim Mods",
+      "description": "EXT (External / No-Inject) untuk The Guardian Valofe.",
+      "features": [
+        "ESP Overlay (Player & NPC)",
+        "No Damage & No Cooldown",
+        "Multiple Damage & Always Crit",
+        "Attack Speed, Move Speed & Cam FOV",
+        "Unli Guardian, Evade, HP Regen & Luck Drop"
+      ]
+    },
+    {
       "title": "LuvPlace [EXT]",
       "pkg": "com.katkit.luvplace",
       "script": "remote://libmod_luvplace_ext.so",
