@@ -1,6 +1,6 @@
 {
-  "app_version_code": 757,
-  "app_version_name": "1.0.757",
+  "app_version_code": 760,
+  "app_version_name": "1.0.760",
   "app_update_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/app-latest/MaximGimang-Injektor-latest.apk",
   "app_changelog": "OTA Mod Downloader: download & update file .so langsung dari cache MaximGimang tanpa update APK.",
   "root_games": [
@@ -82,22 +82,20 @@
       ]
     },
     {
-      "title": "Survival RPG: Island Escape [EXT]",
-      "pkg": "com.action.survival.craft.rpg",
-      "script": "remote://libmod_survivalrpg_ext.so",
-      "mod_file": "libmod_survivalrpg_ext.so",
-      "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_survivalrpg_ext.so",
+      "title": "Free Fire MAX [EXT]",
+      "pkg": "com.dts.freefiremax",
+      "script": "remote://libmod_ffmax_ext.so",
+      "mod_file": "libmod_ffmax_ext.so",
+      "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_ffmax_ext.so",
       "badge": "ROOT • EXT",
-      "mod_version": "Mod v5.7",
-      "supported_version": "5.7",
-      "supported_code": 2887,
+      "mod_version": "HUD v1.5",
+      "supported_version": "*",
       "publisher": "Maxim Mods",
-      "description": "Mod Root No-Inject untuk Survival RPG: Island Escape.",
+      "description": "EXT (External / No-Inject): membaca memori game dari luar proses tanpa kernel driver.",
       "features": [
-        "ESP Overlay",
-        "MultiDmg & Crit Boost",
-        "Fast Attack & Attack Range",
-        "Unli Durable & Fast Craft"
+        "ESP Box, HP, Nama, Knock & Jarak (Skip Teammate)",
+        "Marker Vehicle & Airdrop",
+        "HUD Live FPS, Players, Enemies, Pos & Safe Zone"
       ]
     },
     {
@@ -119,39 +117,6 @@
       ]
     },
     {
-      "title": "Arena of Valor (ID) [EXT]",
-      "pkg": "com.garena.game.kgid",
-      "script": "remote://libmod_aov_ext.so",
-      "mod_file": "libmod_aov_ext.so",
-      "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_aov_ext.so",
-      "badge": "ROOT • EXT",
-      "mod_version": "Mod v1.1",
-      "supported_version": "*",
-      "publisher": "Maxim Mods",
-      "description": "Mod Root No-Inject untuk Arena of Valor Indonesia.",
-      "features": [
-        "ESP Hero (Skip Team)",
-        "Maphack / Map Avatar",
-        "Camera FOV Zoom"
-      ]
-    },
-    {
-      "title": "Honor of Kings (Global) [EXT]",
-      "pkg": "com.levelinfinite.sgameGlobal",
-      "script": "remote://libmod_hok_ext.so",
-      "mod_file": "libmod_hok_ext.so",
-      "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_hok_ext.so",
-      "badge": "ROOT • EXT",
-      "mod_version": "Mod v1.0",
-      "supported_version": "*",
-      "publisher": "Maxim Mods",
-      "description": "Mod Root No-Inject untuk Honor of Kings Global.",
-      "features": [
-        "Maphack",
-        "Camera FOV Zoom"
-      ]
-    },
-    {
       "title": "Last Island of Survival [EXT]",
       "pkg": "com.hero.lastday.survive.and",
       "script": "remote://libmod_lastisle_ext.so",
@@ -166,39 +131,6 @@
         "ESP Overlay",
         "Aim Assist & No Recoil",
         "Fast Gather"
-      ]
-    },
-    {
-      "title": "Polygun Arena [EXT]",
-      "pkg": "com.polygun.arena",
-      "script": "remote://libmod_polygun_ext.so",
-      "mod_file": "libmod_polygun_ext.so",
-      "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_polygun_ext.so",
-      "badge": "ROOT • EXT",
-      "mod_version": "Mod v1.0",
-      "supported_version": "*",
-      "publisher": "Maxim Mods",
-      "description": "Mod Root No-Inject untuk Polygun Arena.",
-      "features": [
-        "ESP Overlay",
-        "Aim Assist & Auto HS",
-        "Unli Ammo"
-      ]
-    },
-    {
-      "title": "Sausage Man [EXT]",
-      "pkg": "com.sofunny.Sausage",
-      "script": "remote://libmod_sausage_ext.so",
-      "mod_file": "libmod_sausage_ext.so",
-      "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_sausage_ext.so",
-      "badge": "ROOT • EXT",
-      "mod_version": "Mod v1.0",
-      "supported_version": "*",
-      "publisher": "Maxim Mods",
-      "description": "Mod Root No-Inject untuk Sausage Man.",
-      "features": [
-        "ESP Overlay",
-        "Aim Assist & No Recoil"
       ]
     },
     {
@@ -298,22 +230,20 @@
       ]
     },
     {
-      "title": "Survival RPG: Island Escape [EXT]",
-      "pkg": "com.action.survival.craft.rpg",
+      "title": "Free Fire MAX [EXT]",
+      "pkg": "com.dts.freefiremax",
       "script": "asset://libTool.so",
       "mod_file": "libmod_nonroot_noinj.so",
       "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_nonroot_noinj.so",
       "badge": "NON-ROOT • EXT",
-      "mod_version": "Mod v5.7",
-      "supported_version": "5.7",
-      "supported_code": 2887,
+      "mod_version": "HUD v1.5",
+      "supported_version": "*",
       "publisher": "Maxim Mods",
       "description": "Mode Non-Root No-Inject via Thin Bridge libTool.so.",
       "features": [
-        "ESP Overlay",
-        "MultiDmg & Crit Boost",
-        "Fast Attack & Attack Range",
-        "Unli Durable & Fast Craft"
+        "ESP Box, HP, Nama, Knock & Jarak (Skip Teammate)",
+        "Marker Vehicle & Airdrop",
+        "HUD Live FPS, Players, Enemies, Pos & Safe Zone"
       ]
     },
     {
@@ -332,6 +262,43 @@
         "Auto Shoot Goal",
         "Unli Stamina & Unli Sprint"
       ]
+    }
+  ],
+  "outdated_games": [
+    {
+      "title": "Survival RPG: Island Escape [OUTDATE / NOT UPDATE]",
+      "pkg": "com.action.survival.craft.rpg",
+      "badge": "OUTDATE • NOT UPDATE",
+      "mod_version": "Mod v5.7",
+      "description": "OUTDATE / NOT UPDATE — dipindahkan ke folder outdate/, tidak di-rebuild."
+    },
+    {
+      "title": "Arena of Valor (ID) [OUTDATE / NOT UPDATE]",
+      "pkg": "com.garena.game.kgid",
+      "badge": "OUTDATE • NOT UPDATE",
+      "mod_version": "Mod v1.1",
+      "description": "OUTDATE / NOT UPDATE — dipindahkan ke folder outdate/, tidak di-rebuild."
+    },
+    {
+      "title": "Honor of Kings (Global) [OUTDATE / NOT UPDATE]",
+      "pkg": "com.levelinfinite.sgameGlobal",
+      "badge": "OUTDATE • NOT UPDATE",
+      "mod_version": "Mod v1.0",
+      "description": "OUTDATE / NOT UPDATE — dipindahkan ke folder outdate/, tidak di-rebuild."
+    },
+    {
+      "title": "Polygun Arena [OUTDATE / NOT UPDATE]",
+      "pkg": "com.polygun.arena",
+      "badge": "OUTDATE • NOT UPDATE",
+      "mod_version": "Mod v1.0",
+      "description": "OUTDATE / NOT UPDATE — dipindahkan ke folder outdate/, tidak di-rebuild."
+    },
+    {
+      "title": "Sausage Man [OUTDATE / NOT UPDATE]",
+      "pkg": "com.sofunny.Sausage",
+      "badge": "OUTDATE • NOT UPDATE",
+      "mod_version": "Mod v1.0",
+      "description": "OUTDATE / NOT UPDATE — dipindahkan ke folder outdate/, tidak di-rebuild."
     }
   ]
 }
