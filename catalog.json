@@ -1,6 +1,6 @@
 {
-  "app_version_code": 778,
-  "app_version_name": "1.0.778",
+  "app_version_code": 780,
+  "app_version_name": "1.0.780",
   "app_update_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/app-latest/MaximGimang-Injektor-latest.apk",
   "app_changelog": "OTA Mod Downloader: download & update file .so langsung dari cache MaximGimang tanpa update APK.",
   "root_games": [
@@ -96,7 +96,8 @@
       "features": [
         "No Fog Visual (WarFog)",
         "Hide Cloud & Blur Plane",
-        "Camera LOD Zoom"
+        "Camera LOD Zoom",
+        "Custom TimeScale Speedup"
       ]
     },
     {
@@ -116,7 +117,7 @@
         "Hide Cloud & Blur Plane",
         "Camera LOD Zoom & Clip Plane",
         "Local TimeScale Speedup",
-        "Lua Script Dumper (luaL_loadbuffer -> /sdcard/Download/rok_lua/)"
+        "Lua Script Dumper (lua_load -> /sdcard/Download/rok_lua/)"
       ]
     },
     {
@@ -282,7 +283,8 @@
       "features": [
         "No Fog Visual (WarFog)",
         "Hide Cloud & Blur Plane",
-        "Camera LOD Zoom"
+        "Camera LOD Zoom",
+        "Custom TimeScale Speedup"
       ]
     },
     {
@@ -302,7 +304,7 @@
         "Hide Cloud & Blur Plane",
         "Camera LOD Zoom & Clip Plane",
         "Local TimeScale Speedup",
-        "Lua Script Dumper (luaL_loadbuffer -> /sdcard/Download/rok_lua/)"
+        "Lua Script Dumper (lua_load -> /sdcard/Download/rok_lua/)"
       ]
     },
     {
