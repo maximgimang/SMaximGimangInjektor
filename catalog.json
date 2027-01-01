@@ -1,6 +1,6 @@
 {
-  "app_version_code": 807,
-  "app_version_name": "1.0.807",
+  "app_version_code": 808,
+  "app_version_name": "1.0.808",
   "app_update_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/app-latest/MaximGimang-Injektor-latest.apk",
   "app_changelog": "OTA Mod Downloader: download & update file .so langsung dari cache MaximGimang tanpa update APK.",
   "root_games": [
@@ -136,6 +136,27 @@
       "features": [
         "Zoom View Camera (Scale 1.0x - 3.5x)",
         "Long Line Direction / Trajectory Dots (5 - 120 dots)"
+      ]
+    },
+    {
+      "title": "Doomsday: Last Survivors [INT]",
+      "pkg": "com.igg.android.doomsdaylastsurvivors",
+      "script": "remote://libmod_doomsday_inj.so",
+      "mod_file": "libmod_doomsday_inj.so",
+      "mod_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/mods-latest/libmod_doomsday_inj.so",
+      "badge": "ROOT • INT",
+      "mod_version": "Mod v1.0",
+      "supported_version": "*",
+      "supported_code": 0,
+      "publisher": "Maxim Mods",
+      "description": "INT (Internal / Dobby Hook): Multi Damage, One Hit, God Mode, Fast Move, No/Fast Reload & Attack Speed untuk mode battle K11Battle.",
+      "features": [
+        "Multi Damage (Damage Mult 1x - 1000x)",
+        "One Hit Kill",
+        "God Mode (Main Hero)",
+        "Fast Move (Speed Mult 1x - 20x)",
+        "No Reload & Fast Reload",
+        "Attack Speed (Speed Mult 1x - 20x)"
       ]
     },
     {
