@@ -1,6 +1,6 @@
 {
-  "app_version_code": 808,
-  "app_version_name": "1.0.808",
+  "app_version_code": 809,
+  "app_version_name": "1.0.809",
   "app_update_url": "https://github.com/maximgimang/SMaximGimangInjektor/releases/download/app-latest/MaximGimang-Injektor-latest.apk",
   "app_changelog": "OTA Mod Downloader: download & update file .so langsung dari cache MaximGimang tanpa update APK.",
   "root_games": [
@@ -149,11 +149,11 @@
       "supported_version": "*",
       "supported_code": 0,
       "publisher": "Maxim Mods",
-      "description": "INT (Internal / Dobby Hook): Multi Damage, One Hit, God Mode, Fast Move, No/Fast Reload & Attack Speed untuk mode battle K11Battle.",
+      "description": "INT (Internal / Dobby Hook): Multi Damage, One Hit, God Mode, Fast Move, No/Fast Reload & Attack Speed untuk mode battle KSBattle & K11Battle.",
       "features": [
         "Multi Damage (Damage Mult 1x - 1000x)",
         "One Hit Kill",
-        "God Mode (Main Hero)",
+        "God Mode (Player Units)",
         "Fast Move (Speed Mult 1x - 20x)",
         "No Reload & Fast Reload",
         "Attack Speed (Speed Mult 1x - 20x)"
